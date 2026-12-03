@@ -2,10 +2,10 @@
   "appId": "com.aconta.app",
   "appName": "Aconta",
   "webDir": "www",
-  "backgroundColor": "#05080f",
+  "backgroundColor": "#f7f6fb",
   "ios": {
     "contentInset": "never",
-    "backgroundColor": "#05080f",
+    "backgroundColor": "#f7f6fb",
     "scrollEnabled": false
   }
 }
