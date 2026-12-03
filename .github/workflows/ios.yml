@@ -45,7 +45,7 @@ jobs:
           setp () { /usr/libexec/PlistBuddy -c "Add :$1 $2 $3" "$PLIST" 2>/dev/null || /usr/libexec/PlistBuddy -c "Set :$1 $3" "$PLIST"; }
           setp NSMicrophoneUsageDescription string "O Aconta usa o microfone para anotar seus gastos por voz."
           setp NSSpeechRecognitionUsageDescription string "O Aconta transforma o que você fala em lançamentos, como 45 reais na padaria."
-          setp UIStatusBarStyle string UIStatusBarStyleLightContent
+          setp UIStatusBarStyle string UIStatusBarStyleDarkContent
           setp UIViewControllerBasedStatusBarAppearance bool false
           setp CFBundleDisplayName string Aconta
 
